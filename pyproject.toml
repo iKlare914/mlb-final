@@ -1,0 +1,17 @@
+[project]
+name = "mlb-final-factor-study"
+version = "1.0.0"
+description = "Point-in-time A-share valuation and profitability factor study"
+requires-python = ">=3.11"
+dependencies = [
+    "baostock==0.9.4",
+    "matplotlib>=3.8",
+    "numpy>=1.26",
+    "openpyxl>=3.1",
+    "pandas>=2.1",
+    "python-dotenv>=1.0",
+    "requests>=2.31",
+]
+
+[tool.uv]
+package = false

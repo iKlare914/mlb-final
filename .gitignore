@@ -1,0 +1,23 @@
+# Research inputs, generated results and local notes
+/data/
+/outputs/
+/research/data_samples/
+/research/evidence/
+/research/reports/
+*.docx
+*.pdf
+*.md
+!/README.md
+/research/requirements.txt
+/research/write_report.py
+/research/probe_free_data.py
+/research/check_tushare_panel.py
+
+# Python environment and local credentials
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+.env.*
+!/.env.example
